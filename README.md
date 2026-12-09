@@ -1,2 +1,2 @@
-# College-Placement-Managemnt
+College Placement Management System
 Java-based College Placement Management System
